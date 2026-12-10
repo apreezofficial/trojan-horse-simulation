@@ -1,0 +1,99 @@
+2026-12-10 03:54:43,688 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 03:54:43,705 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 03:54:43,705 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 03:54:43,717 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 03:54:43,718 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 03:54:43,725 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 03:54:43,726 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 03:54:43,734 WARNING REJECTED path=/upload/private.png error=Only named dummy fixtures are accepted
+2026-12-10 03:54:43,735 INFO "POST /upload/private.png HTTP/1.1" 400 -
+2026-12-10 03:55:19,900 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 03:55:19,917 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 03:55:19,917 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 03:55:19,927 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 03:55:19,928 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 03:55:19,936 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 03:55:19,937 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 03:55:19,959 WARNING REJECTED path=/upload/private.png error=Only named dummy fixtures are accepted
+2026-12-10 03:55:19,959 INFO "POST /upload/private.png HTTP/1.1" 400 -
+2026-12-10 03:55:21,083 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 03:55:21,098 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 03:55:21,098 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 03:55:21,104 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 03:55:21,106 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 03:55:21,114 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 03:55:21,115 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 04:00:48,855 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:00:48,864 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 04:00:48,865 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 04:00:48,873 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 04:00:48,873 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 04:00:48,878 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 04:00:48,878 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:00:48,889 WARNING REJECTED path=/upload/private.png error=Use a dummy-*.png fixture name
+2026-12-10 04:00:48,890 INFO "POST /upload/private.png HTTP/1.1" 400 -
+2026-12-10 04:01:09,546 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:01:09,555 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 04:01:09,555 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 04:01:09,561 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 04:01:09,561 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 04:01:09,572 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 04:01:09,572 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:01:09,596 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:01:10,512 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:01:10,519 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 04:01:10,520 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 04:01:10,524 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 04:01:10,525 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 04:01:10,541 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 04:01:10,541 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:01:19,570 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:01:19,575 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 04:01:19,575 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 04:01:19,581 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 04:01:19,581 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 04:01:19,587 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 04:01:19,587 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:01:19,597 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:01:19,604 INFO RECEIVED {"filename": "dummy-extra.png", "bytes": 179, "sha256": "013e9755ccf5a755f673ac9c13514535b3bf8be4e5adf6be99a596838ee28cfa"}
+2026-12-10 04:01:19,604 INFO "POST /upload/dummy-extra.png HTTP/1.1" 200 -
+2026-12-10 04:01:19,609 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 177, "sha256": "bc71e4819256c9b1aea09d1e659d60f8bbb7378af9ef95d15d4dd625bbe964e5"}
+2026-12-10 04:01:19,609 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:01:19,615 WARNING REJECTED path=/upload/private.png error=Use a dummy-*.png fixture name
+2026-12-10 04:01:19,615 INFO "POST /upload/private.png HTTP/1.1" 400 -
+2026-12-10 04:01:20,569 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:01:20,579 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 04:01:20,580 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 04:01:20,588 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 04:01:20,588 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 04:01:20,615 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 04:01:20,615 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:05:51,223 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:05:51,225 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 04:05:51,225 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 04:05:51,226 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 04:05:51,226 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 04:05:51,227 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 04:05:51,227 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:05:51,230 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:05:51,231 INFO RECEIVED {"filename": "dummy-extra.png", "bytes": 179, "sha256": "013e9755ccf5a755f673ac9c13514535b3bf8be4e5adf6be99a596838ee28cfa"}
+2026-12-10 04:05:51,231 INFO "POST /upload/dummy-extra.png HTTP/1.1" 200 -
+2026-12-10 04:05:51,232 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 177, "sha256": "bc71e4819256c9b1aea09d1e659d60f8bbb7378af9ef95d15d4dd625bbe964e5"}
+2026-12-10 04:05:51,232 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:05:51,233 WARNING REJECTED path=/upload/private.png error=Use a dummy-*.png fixture name
+2026-12-10 04:05:51,233 INFO "POST /upload/private.png HTTP/1.1" 400 -
+2026-12-10 04:07:31,551 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:07:31,581 INFO RECEIVED {"filename": "dummy-blue.png", "bytes": 179, "sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7"}
+2026-12-10 04:07:31,581 INFO "POST /upload/dummy-blue.png HTTP/1.1" 200 -
+2026-12-10 04:07:31,613 INFO RECEIVED {"filename": "dummy-green.png", "bytes": 179, "sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed"}
+2026-12-10 04:07:31,613 INFO "POST /upload/dummy-green.png HTTP/1.1" 200 -
+2026-12-10 04:07:31,647 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 180, "sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade"}
+2026-12-10 04:07:31,647 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:07:31,692 INFO "GET /probe HTTP/1.1" 200 -
+2026-12-10 04:07:31,729 INFO RECEIVED {"filename": "dummy-extra.png", "bytes": 179, "sha256": "013e9755ccf5a755f673ac9c13514535b3bf8be4e5adf6be99a596838ee28cfa"}
+2026-12-10 04:07:31,729 INFO "POST /upload/dummy-extra.png HTTP/1.1" 200 -
+2026-12-10 04:07:31,764 INFO RECEIVED {"filename": "dummy-red.png", "bytes": 177, "sha256": "bc71e4819256c9b1aea09d1e659d60f8bbb7378af9ef95d15d4dd625bbe964e5"}
+2026-12-10 04:07:31,764 INFO "POST /upload/dummy-red.png HTTP/1.1" 200 -
+2026-12-10 04:07:31,830 WARNING REJECTED path=/upload/private.png error=Use a dummy-*.png fixture name
+2026-12-10 04:07:31,831 INFO "POST /upload/private.png HTTP/1.1" 400 -
+2026-12-10 04:07:59,603 INFO "GET /probe HTTP/1.1" 200 -

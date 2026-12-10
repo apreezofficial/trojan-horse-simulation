@@ -1,0 +1,26 @@
+{
+  "scope": "Loopback HTTP demonstration using generated dummy PNGs",
+  "files": [
+    {
+      "filename": "dummy-red.png",
+      "bytes": 180,
+      "source_sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade",
+      "received_sha256": "abd5b93621e5eb237c5199a640c6567e594c63e87a698cc18057122b288c5ade",
+      "match": true
+    },
+    {
+      "filename": "dummy-blue.png",
+      "bytes": 179,
+      "source_sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7",
+      "received_sha256": "12fab377c30c918eda240731caddcded042eae2d98a03e8dd6f43ca5ad8c48f7",
+      "match": true
+    },
+    {
+      "filename": "dummy-green.png",
+      "bytes": 179,
+      "source_sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed",
+      "received_sha256": "96f5ea3db612d90f7d53b6bb7f2d06df3ac3908a633698cfc79525340be4d7ed",
+      "match": true
+    }
+  ]
+}
